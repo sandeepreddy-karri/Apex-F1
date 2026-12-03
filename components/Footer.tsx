@@ -20,7 +20,7 @@ export default function Footer() {
         <div>
           <span className="clip-tag inline-block bg-f1red px-4 py-1 font-display text-4xl font-black italic">APEX</span>
           <p className="mt-5 max-w-sm text-silver/75">
-            A love letter to Formula 1 — the speed, the engineering, the rivalries and the people who make milliseconds matter.
+            A love letter to F1 — the speed, the engineering, the rivalries and the people who make milliseconds matter.
           </p>
           <div className="mt-6 flex gap-3" aria-label="Social media (placeholders)">
             {[Camera, MessageCircle, Play, Rss].map((Icon, i) => (
